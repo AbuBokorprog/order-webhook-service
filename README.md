@@ -25,7 +25,7 @@ applies each event **exactly once**, and keeps the full history of an order.
 
 ## Quick start
 
-You need **Node.js 20+** and **PostgreSQL 14+** (Docker is the easiest way).
+You need **Node.js 22.12+** and **PostgreSQL 14+** (Docker is the easiest way).
 
 ```bash
 npm install
